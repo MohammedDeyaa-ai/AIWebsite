@@ -19,6 +19,4 @@ models = [
 
 @app.get("/api/models/")
 async def modelsAPI():
-    return {
-        "models": models
-    }
+    return {"models": models}
