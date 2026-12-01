@@ -2,3 +2,4 @@
 /.venv
 /src/nexusai
 /uv.lock
+mailmap.txt
