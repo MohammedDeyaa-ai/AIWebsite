@@ -22,6 +22,3 @@ async def modelsAPI():
     return {
         "models": models
     }
-
-@app.frontend("/", directory="dist", fallback="main.html")
-async def g():
